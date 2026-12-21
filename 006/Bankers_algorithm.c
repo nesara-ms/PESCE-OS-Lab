@@ -1,4 +1,3 @@
-
 #include <stdio.h>
 #include <stdlib.h>
 #include <stdbool.h>
@@ -22,7 +21,6 @@ int main()
         {2, 1, 1},
         {0, 0, 2}
     };
-
     int max[PROCESSES][RESOURCES] = {
         {7, 5, 3},
         {3, 2, 2},
@@ -30,7 +28,6 @@ int main()
         {2, 2, 2},
         {4, 3, 3}
     };
-
     int avail[RESOURCES];
 
     for (int i = 0; i < RESOURCES; i++)
@@ -44,7 +41,6 @@ int main()
     }
 
     isSafe(processes, avail, max, allot);
-
     return 0;
 }
 
@@ -106,13 +102,11 @@ bool isSafe(int processes[], int avail[], int max[][RESOURCES], int allot[][RESO
             return false;
         }
     }
-
     printf("System is in a safe state.\nSafe sequence is: ");
 
     for (int i = 0; i < PROCESSES; i++)
         printf("%d ", safeSeq[i]);
 
     printf("\n");
-
     return true;
 }
