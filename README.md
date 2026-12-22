@@ -1,26 +1,26 @@
 
-# 💻 PESCE – Operating Systems Lab
+# PESCE – Operating Systems Lab
 
-📚 A collection of C programs and practical implementations completed as part of the **Operating Systems Laboratory at PESCE**.
+ A collection of C programs and practical implementations completed as part of the **Operating Systems Laboratory at PESCE**.
 
-### 🚀 Topics Covered
-- ⚙️ Process Management
-- 🔄 CPU Scheduling Algorithms
-- 🔐 Process Synchronization
-- 🚫 Deadlock Management
-- 🧠 Memory Management
-- 💾 Disk Scheduling
-- 📂 File Management
+###  Topics Covered
+-  Process Management
+-  CPU Scheduling Algorithms
+-  Process Synchronization
+-  Deadlock Management
+-  Memory Management
+-  Disk Scheduling
+-  File Management
 
-### 🛠️ Technologies Used
+###  Technologies Used
 - C Programming
 - GCC Compiler
 - Visual Studio Code
 
-### 🎯 Objective
+###  Objective
 To understand core Operating Systems concepts through practical implementation and hands-on programming.
 
-### 👨‍💻 Author
+###  Author
 **Nesara M S**
 
 CSE(BS)|PESCE
