@@ -1,6 +1,5 @@
 // C implementation of First - Fit algorithm
 #include<stdio.h>
-
 // Function to allocate memory to
 // blocks as per First fit algorithm
 void firstFit(int blockSize[], int m, int processSize[], int n)
@@ -8,7 +7,6 @@ void firstFit(int blockSize[], int m, int processSize[], int n)
     int i, j;
     // Stores block id of the block allocated to a process
     int allocation[n];
-
     // Initially no block is assigned to any process
     for(i = 0; i < n; i++)
     {
@@ -24,10 +22,8 @@ void firstFit(int blockSize[], int m, int processSize[], int n)
             {
                 // allocating block j to the ith process
                 allocation[i] = j;
-
                 // Reduce available memory in this block.
-                blockSize[j] -= processSize[i];
-
+                blockSize[j] = 0;
                 break;    //go to the next process in the queue
             }
         }
@@ -53,7 +49,6 @@ int main()
     int processSize[] = {212, 417, 112, 426};
     m = sizeof(blockSize) / sizeof(blockSize[0]);
     n = sizeof(processSize) / sizeof(processSize[0]);
-
     firstFit(blockSize, m, processSize, n);
     return 0 ;
 }
